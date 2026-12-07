@@ -62,7 +62,7 @@ function AuthProvider({ children }: { children: React.ReactNode }) {
   const signIn = React.useCallback(async (email: string, password: string) => {
     await new Promise((r) => setTimeout(r, 700))
     if (password.length < 6) throw new Error("That email and password don’t match. Check them and try again.")
-    const u = { name: "Andrea Reyes", email, role: "Store manager" }
+    const u = { name: "Wayne Lazam", email, role: "CEO" }
     setUser(u)
     try { sessionStorage.setItem(SESSION_KEY, JSON.stringify(u)) } catch {}
     return u

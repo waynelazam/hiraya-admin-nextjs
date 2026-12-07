@@ -14,7 +14,7 @@ import { Label } from "@/components/ui/label"
 export function LoginView() {
   const { signIn } = useAuth()
   const router = useRouter()
-  const [email, setEmail] = React.useState("andrea@hirayastore.ph")
+  const [email, setEmail] = React.useState("testemail@email.com.ph")
   const [password, setPassword] = React.useState("")
   const [show, setShow] = React.useState(false)
   const [loading, setLoading] = React.useState(false)
